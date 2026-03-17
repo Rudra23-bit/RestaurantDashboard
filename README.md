@@ -42,4 +42,4 @@ cd <YOUR_PROJECT_NAME>
 npm install
 
 # Run the project
-npm run dev
+npm run dev"# RestaurantDashboard" 
