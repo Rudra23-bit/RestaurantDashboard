@@ -27,19 +27,4 @@ It transforms a generic accounting system into a **kitchen-first operations dash
 
 ---
 
-## 💻 Getting Started
 
-Follow these steps to run the project locally:
-
-```sh
-# Clone the repository
-git clone <YOUR_GIT_URL>
-
-# Go into the project folder
-cd <YOUR_PROJECT_NAME>
-
-# Install dependencies
-npm install
-
-# Run the project
-npm run dev"# RestaurantDashboard" 
