@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Serif+Display&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 25% 97%;
+    --foreground: 20 20% 14%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 20% 14%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 20% 14%;
+
+    --primary: 15 80% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 20 14% 12%;
+    --secondary-foreground: 30 25% 97%;
+
+    --muted: 30 15% 92%;
+    --muted-foreground: 20 10% 45%;
+
+    --accent: 30 15% 92%;
+    --accent-foreground: 20 14% 12%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 152 69% 31%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 45 93% 47%;
+    --warning-foreground: 20 20% 14%;
+
+    --border: 30 15% 88%;
+    --input: 30 15% 88%;
+    --ring: 15 80% 50%;
+
+    --radius: 0.625rem;
+
+    --sidebar-background: 20 14% 12%;
+    --sidebar-foreground: 30 20% 75%;
+    --sidebar-primary: 15 80% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 20 12% 18%;
+    --sidebar-accent-foreground: 30 25% 93%;
+    --sidebar-border: 20 10% 20%;
+    --sidebar-ring: 15 80% 50%;
+    --sidebar-muted: 20 10% 28%;
+
+    --chart-1: 15 80% 50%;
+    --chart-2: 152 69% 31%;
+    --chart-3: 45 93% 47%;
+    --chart-4: 0 72% 51%;
+    --chart-5: 280 55% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'DM Sans', system-ui, sans-serif;
+  }
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .font-display {
+    font-family: 'DM Serif Display', serif;
+  }
+}
+
+@layer components {
+  .kpi-card {
+    @apply bg-card rounded-xl border p-5 shadow-sm;
+  }
+  .status-paid {
+    @apply bg-[hsl(var(--success))] text-[hsl(var(--success-foreground))];
+  }
+  .status-pending {
+    @apply bg-[hsl(var(--warning))] text-[hsl(var(--warning-foreground))];
+  }
+  .status-overdue {
+    @apply bg-[hsl(var(--destructive))] text-[hsl(var(--destructive-foreground))];
+  }
+  .data-table {
+    @apply w-full text-sm;
+  }
+  .data-table th {
+    @apply text-left font-semibold text-muted-foreground py-2.5 px-3 border-b text-xs uppercase tracking-wider;
+  }
+  .data-table td {
+    @apply py-3 px-3 border-b text-sm;
+  }
+  .data-table tr:hover td {
+    @apply bg-muted/50;
+  }
+}
